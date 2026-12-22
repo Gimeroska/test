@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ru" class="html theme-light">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="color-scheme" content="dark light">
+	<title>Влияние цвета на восприятие информации</title>
+
+	<meta name="viewport" content="width=device-width, initial-scale=1"> <!-- хз что это, но оно что-то делает с размером страницы -->
+
+	<meta name="description"
+		content="Справочный материал и рекомендации по использованию цветовой палитры в учебрных целях" />
+	<!-- короткое описание сайта на предпросмотре -->
+	<meta property="og:title" content="Влияние цвета на восприятие информации" /> <!-- заголовок шэринга -->
+	<meta property="description"
+		content="Справочный материал и рекомендации по использованию цветовой палитры в учебрных целях" />
+	<!-- описания сайта при шеринге -->
+	<meta property="og:url" content="https://color-and-information" /> <!-- ссылка -->
+	<meta property="og:image" content="./images/ico.png" /> <!-- изображение в шеринге -->
+
+	<link rel="icon" href="./images/ico.png" sizes="any" /> <!-- иконка сайта для старых браузеров -->
+	<link rel="apple-touch-icon" href="./images/icoCircle.png" /> <!-- иконка как у приложения -->
+
+	<link rel="stylesheet" href="./CSS-files/global.css" />
+	<link rel="stylesheet" href="./CSS-files/header.css" />
+	<link rel="stylesheet" href="./CSS-files/main.css" />
+	<link rel="stylesheet" href="./CSS-files/roots.css" />
+</head>
+
+<body>
+	<header id="header">
+		<div class="header">
+			<a id="to-top" href="#">
+				<img class="image_logo" src="./images/ico.png" alt="Минималистичный радужный глаз" />
+			</a>
+			<nav class="navigation">
+				<li class="nav_list">
+					<ul>
+						<a href="#stats">Диаграммы</a>
+					</ul>
+					<ul>
+						<a href="#how-better">Советы</a>
+					</ul>
+					<ul>
+						<a href="">Примеры</a>
+					</ul>
+				</li>
+			</nav>
+			<div class="buttons-block">
+				<button class="button button-theme" type="button">☾ Тёмная</button>
+				<button class="button button-about" type="button">ⓘ О проекте</button>
+			</div>
+		</div>
+	</header>
+
+	<main class="main">
+		<section class="main-block block">
+			<h1 class="main-title">
+				<p class="rainbow-text">Цвет</p>
+				и его<br />
+				<p class="rainbow-text">влияние</p>
+			</h1>
+			<img src="./images/ico.png" alt="Минималистичный радужный глаз" />
+			<div class="information">
+				<p class="text-info text">
+					Как цвет помогает воспринимать информацию, удерживать внимание и
+					создавать комфортную учебную среду.
+				</p>
+				<button id="show-more_button" class="button show-more_button" type="button">
+					подробнее
+				</button>
+			</div>
+			<div class="more-information block visually-hidden">
+				Сочетание цветов играет важную роль в восприятии информации, именно
+				поэтому важно понимать какие цвета лучше комбинировать друг с другом,
+				чтобы учебный процесс стал проще и для учителей, и для учеников.
+			</div>
+		</section>
+
+		<section class="main-info">
+			<div class="title-card-block">
+				<h2 class="card-title">Основная информация</h2>
+			</div>
+			<div class="main-info-block block">
+				<div class="main-info-text">
+					<h3 class="title">Цвет - часть учебного сообщения</h3>
+					<p class="text">Цвет выделяет важное, помогает группировать материал и задаёт визуальную иерархию. Но избыток
+						ярких оттенков и слабый контраст могут затруднять чтение.</p>
+					<p class="text">Для презентаций, карточек и раздаток выбирайте ограниченную палитру и проверяйте читаемость
+						текста на расстоянии.</p>
+				</div>
+				<div class="main-info-img"
+					style="border-radius:18px;min-height:190px;background:linear-gradient(125deg,#ffb52e,#f84c6b,#9d4df0,#168de9,#19b98d);display:grid;place-items:center;color:white;font-size:clamp(25px,4vw,42px);font-weight:850;letter-spacing:-.04em;text-shadow:0 2px 12px #2225">
+					ЦВЕТ → СМЫСЛ
+				</div>
+			</div>
+		</section>
+
+		<section id="stats" class="scroll stats-section">
+			<div class="title-card-block">
+				<h2 class="card-title">Данные и результаты опроса</h2>
+			</div>
+			<div class="stats">
+				<article class="block chartbox">
+					<h3>Какую цветовую тему предпочитают</h3>
+					<div class="bar-chart">
+						<div class="bar"><b>17,6%</b><i style="--h:26%;--c:#3979e8"></i><span>Светлую</span></div>
+						<div class="bar"><b>68,6%</b><i style="--h:100%;--c:#e13e19"></i><span>Тёмную</span></div>
+						<div class="bar"><b>13,7%</b><i style="--h:20%;--c:#f2a900"></i><span>Без разницы</span></div>
+					</div>
+					<p class="note">Большинство участников указали предпочтение тёмной теме.</p>
+				</article>
+				<article class="block chartbox">
+					<h3>Зависит ли тема от типа задачи?</h3>
+					<div class="bar-chart">
+						<div class="bar"><b>17,6%</b><i style="--h:24%;--c:#3979e8"></i><span>Светлая для учёбы</span></div>
+						<div class="bar"><b>72,5%</b><i style="--h:100%;--c:#f0a000"></i><span>Одна тема</span></div>
+						<div class="bar"><b>9,9%</b><i style="--h:14%;--c:#27ad68"></i><span>Другие варианты</span></div>
+					</div>
+					<p class="note">72,5% сообщили, что используют одну и ту же тему. Остальные ответы распределены между
+						несколькими вариантами.</p>
+				</article>
+				<article class="block chartbox">
+					<h3>Комфортное сочетание фона и текста</h3>
+					<div class="bar-chart">
+						<div class="bar"><b>47,1%</b><i style="--h:100%;--c:#3979e8"></i><span>Чёрный на белом</span></div>
+						<div class="bar"><b>47,1%</b><i style="--h:100%;--c:#df3d1c"></i><span>Белый на чёрном</span></div>
+						<div class="bar"><b>5,8%</b><i style="--h:13%;--c:#f2a900"></i><span>Другие</span></div>
+					</div>
+					<p class="note">В долгосрочной перспективе голоса разделились поровну..</p>
+				</article>
+				<article class="block chartbox">
+					<h3>Усталость глаз при чтении с экрана более 30 минут</h3>
+					<div class="bar-chart">
+						<div class="bar"><b>7,8%</b><i style="--h:17%;--c:#3979e8"></i><span>Постоянно</span></div>
+						<div class="bar"><b>15,7%</b><i style="--h:33%;--c:#df3d1c"></i><span>Часто</span></div>
+						<div class="bar"><b>47,1%</b><i style="--h:100%;--c:#f0a000"></i><span>Редко</span></div>
+						<div class="bar"><b>29,4%</b><i style="--h:62%;--c:#22a34a"></i><span>Почти никогда</span></div>
+					</div>
+					<p class="note">Меньше 1/3 не испытывают усталости глаз при долгом чтении с экрана.</p>
+				</article>
+			</div>
+		</section>
+
+		<section id="how-better" class="scroll how-better-section">
+			<div class="title-card-block">
+				<h2 class="card-title">Практические советы</h2>
+			</div>
+			<div class="how-better-block">
+				<article class="block how-better">
+					<div class="block style example">ГЛАВНОЕ</div>
+					<h3>Выделяйте главное</h3>
+					<p class="note">Оставьте один акцентный цвет для ключевых терминов, важных дат и заданий.</p>
+				</article>
+				<article class="block how-better">
+					<div class="block contrasting example">КОНТРАСТ</div>
+					<h3>Следите за контрастом</h3>
+					<p class="note">Текст должен отчётливо отделяться от фона. Не полагайтесь только на цвет для передачи смысла.</p>
+				</article>
+				<article class="block how-better">
+					<div class="block colors example">
+						<div class="block color1"></div>
+						<div class="block color2"></div>
+						<div class="block color3"></div>
+					</div>
+					<h3>Ограничьте палитру</h3>
+					<p class="note">Используйте несколько согласованных оттенков, а не множество конкурирующих цветов.</p>
+				</article>
+				<article class="block how-better">
+					<div class="block test example">🖥️ 👀</div>
+					<h3>Проверьте экран</h3>
+					<p class="note">Посмотрите на материал с последнего ряда и при освещении, в котором проходит урок.</p>
+				</article>
+			</div>
+		</section>
+	</main>
+	<footer></footer>
+	<script src="./JS-files/main.js"></script>
+</body>
+
+</html>

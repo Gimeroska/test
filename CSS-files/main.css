@@ -1,0 +1,278 @@
+.main {
+	max-inline-size: 1440px;
+	margin: 0 auto;
+
+  block-size: 10000px;
+}
+
+/*блок с заголовком*/
+.main-block {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	grid-template-rows: 1fr min-content min-content;
+
+	align-items: center;
+
+	padding: 20px;
+	margin-bottom: 20px;
+	border-bottom: solid 1px var(--border-color);
+	border-radius: 0 0 20px 20px;
+}
+
+.main-block img {
+	max-inline-size: 100%; /*указан размер изобрадению, чтобы оно не выходило за рамки блока*/
+}
+
+.main-title {
+	display: inline;
+	font-size: clamp(3.75rem, -2.5rem + 15.625vw, 7.5rem);
+}
+
+@media (min-width: 1024px) {
+	.main-title {
+		font-size: clamp(7.5rem, 1.3462rem + 9.6154vw, 10rem);
+	}
+}
+
+.rainbow-text {
+	display: inline; /*повторение в main-title*/
+
+	background: linear-gradient(
+		130deg,
+		rgb(0, 119, 255) 0%,
+		rgb(115, 0, 255) 25%,
+		rgb(212, 0, 255) 50%,
+		rgb(255, 145, 0) 75%,
+		rgb(255, 47, 0) 100%
+	);
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+}
+
+.information {
+	display: grid;
+	grid-template-columns: 3fr 1fr;
+
+	padding-bottom: 20px;
+	gap: 10px;
+}
+
+.text-info {
+	font-size: 20px;
+}
+
+.more-information {
+	line-height: 1.4;
+
+	border: none;
+	background-color: var(--background-more-information-block);
+
+	grid-row: -1;
+}
+
+/*блок с основной информацией*/
+.main-info {
+	padding: 20px;
+}
+
+.title-card-block:before {
+	content: "";
+	width: 5px;
+	height: 29px;
+	border-radius: 8px;
+	background: linear-gradient(#ff79c7, #6a6cff, #4dcfff);
+}
+
+.main-info-block {
+	display: grid;
+	grid-template-columns: 1fr 1.3fr;
+	gap: 15px;
+}
+
+.main-info-text {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+
+  gap: 8px;
+}
+
+
+/*блок со статистикой*/
+.stats-section {
+	margin-top: 20px;
+	padding: 10px 20px;
+}
+
+.bar i {
+	display: block;
+	width: min(56px, 75%);
+	height: var(--h);
+	min-height: 5px;
+	border-radius: 9px 9px 2px 2px;
+	background: var(--c);
+	box-shadow: 0 4px 16px color-mix(in srgb, var(--c) 28%, transparent);
+}
+
+.bar b {
+	font-size: 13px;
+}
+
+.bar-chart {
+	display: flex;
+	align-items: end;
+	gap: clamp(8px, 2vw, 22px);
+	height: 170px;
+
+	padding: 15px 10px 5px;
+	border-bottom: 1px solid var(--border-color);
+  margin-bottom: 5px;
+}
+
+.bar {
+	flex: 1;
+	min-width: 0;
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	justify-content: end;
+	align-items: center;
+	height: 100%;
+	gap: 7px;
+	font-size: 12px;
+}
+
+.stats {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 18px;
+}
+
+.chartbox {
+	min-height: 275px;
+}
+
+.chartbox img {
+	max-width: 100%;
+	height: auto;
+}
+
+.note {
+  color: var(--text-color);
+}
+
+
+/*как лучше*/
+.how-better-section {
+	padding: 10px 20px;
+	margin-top: 20px;
+}
+
+.how-better-block {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+
+	gap: 10px;
+}
+
+.how-better {
+	display: flex;
+	flex-direction: column;
+
+	gap: 10px;
+}
+
+.example {
+	min-block-size: 2rem;
+	inline-size: 100%;
+
+	font-weight: 600;
+
+	text-align: center;
+	align-content: center;
+	justify-content: center;
+}
+
+.style {
+	text-decoration: 2px underline red;
+}
+
+.contrasting {
+	background-color: black;
+	color: white;
+}
+
+.colors {
+	display: flex;
+	justify-content: space-evenly;
+
+	gap: 5px;
+}
+
+.color1 {
+	background-color: navajowhite;
+}
+
+.color2 {
+	background-color: black;
+}
+
+.color3 {
+	background-color: red;
+}
+
+
+
+
+
+@media (width <= 700px) {
+	.header {
+		grid-template-columns: min-content min-content auto;
+	}
+
+	.navigation {
+		position: absolute;
+		inline-size: 1px;
+		block-size: 1px;
+		overflow: hidden;
+		clip: rect(0 0 0 0);
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+
+	.information, .more-information {
+		grid-column-start: 1;
+		grid-column-end: -1;
+	}
+
+	.main-info-block {
+		grid-template-columns: 1fr;
+	}
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (width < 550px) {
+	.main-block {
+		grid-template-columns: 1fr;
+	}
+
+	.main-block img {
+		position: absolute;
+		inline-size: 1px;
+		block-size: 1px;
+		overflow: hidden;
+		clip: rect(0 0 0 0);
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+
+	.information {
+		border-top: solid 1px var(--border-color);
+
+		grid-template-columns: 1fr;
+	}
+}

@@ -1,0 +1,53 @@
+#header {
+  position: sticky;
+  top: 0;
+
+  border-bottom: solid 1px var(--border-color);
+
+  background-color: var(--header-background-color);
+  backdrop-filter: blur(18px);
+}
+
+.header {
+  max-inline-size: 1440px;
+
+  margin: 0 auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: min-content 2fr 1.2fr;
+  grid-template-rows: var(--header-block-size);
+}
+
+.image_logo {
+  height: 100%;
+}
+
+/*блок с навигацией по сайту*/
+.navigation {
+  grid-column: 2;
+}
+
+.nav_list {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+
+  gap: 5px;
+
+  inline-size: 100%;
+  block-size: 100%;
+
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.buttons-block {
+  display: flex;
+  align-items: center;
+  justify-content: right;
+
+  grid-column: 3;
+
+  gap: 10px;
+}
