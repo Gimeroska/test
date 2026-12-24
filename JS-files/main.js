@@ -2,6 +2,8 @@ const html = document.querySelector(".html")
 const buttonTheme = document.querySelector(".button-theme")
 const showMoreButton = document.getElementById("show-more_button")
 const moreInformation = document.querySelector(".more-information")
+const navigationButton = document.querySelector(".nav-button")
+const navigation = document.querySelector(".navigation")
 
 let oldText
 function moreInfo(button, element) {
@@ -21,12 +23,12 @@ function swichTheme() {
     html.classList.remove("theme-light")
     html.classList.add("theme-dark")
 
-    buttonTheme.textContent = "☀ Светлая"
+    buttonTheme.querySelector('use').setAttribute('href', '#sun');
   } else {
     html.classList.remove("theme-dark")
     html.classList.add("theme-light")
 
-    buttonTheme.textContent = "☾ Тёмная"
+    buttonTheme.querySelector('use').setAttribute('href', '#moon');
   }
 }
 
@@ -43,3 +45,18 @@ document.getElementById("to-top").addEventListener("click", (e) => {
   e.preventDefault();
   window.scrollTo({ top: 0});
 });
+
+/*кнопка нафигации на узких устройствах*/
+(() => {
+  function toggle(open) {
+    navigationButton.querySelector('use').setAttribute('href', open ? '#close' : '#bars');
+    navigationButton.classList.toggle("open")
+
+    navigation.classList.toggle("nav-open", open)
+    navigation.classList.toggle("block", open)
+  }
+
+  navigationButton.addEventListener('click', () => {
+    toggle(!navigationButton.classList.contains('open'))
+  })
+})()
