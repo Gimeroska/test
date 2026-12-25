@@ -1,9 +1,16 @@
 const html = document.querySelector(".html")
+
 const buttonTheme = document.querySelector(".button-theme")
+
 const showMoreButton = document.getElementById("show-more_button")
 const moreInformation = document.querySelector(".more-information")
+
 const navigationButton = document.querySelector(".nav-button")
 const navigation = document.querySelector(".navigation")
+
+const buttonAbout = document.querySelector(".button-about")
+const buttonModalClose = document.querySelector(".close")
+const modal = document.getElementById("about")
 
 let oldText
 function moreInfo(button, element) {
@@ -60,3 +67,21 @@ document.getElementById("to-top").addEventListener("click", (e) => {
     toggle(!navigationButton.classList.contains('open'))
   })
 })()
+
+/* модальное окно */
+buttonAbout.addEventListener("click", () => {
+  modal.showModal()
+  document.documentElement.style.overflow = "hidden";
+})
+
+buttonModalClose.addEventListener("click", () => {
+  modal.close()
+  document.documentElement.style.overflow = "";
+})
+
+//modal.addEventListener("click", (e) => { закрытие при нажатии на фон
+//  if (e.target === modal) {
+//    modal.close()
+//    document.documentElement.style.overflow = "";
+//  }
+//})

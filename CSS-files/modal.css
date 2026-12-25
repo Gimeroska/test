@@ -1,0 +1,45 @@
+.modal {
+  position: fixed;
+
+  inline-size: min(92vw, 40rem);
+
+  padding: 30px;
+
+  background-color: var(--background-color);
+  color: var(--main-text-color);
+  
+  inset: 0;
+}
+
+.modal::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.close {
+  position: absolute;
+
+  top: 1rem;
+  right: 1rem;
+}
+
+.about-title {
+  font-size: 180%;
+}
+
+.modal-text {
+  margin: 1rem 0.5rem;
+}
+
+.modal li {
+  list-style:disc;
+
+  margin-top: 0.5rem;
+  margin-left: 1.5rem;
+}
+
+.modal li a {
+  color: var(--accent);
+  text-decoration: underline;
+}

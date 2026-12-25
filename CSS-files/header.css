@@ -79,6 +79,11 @@
   font-size: medium;
 }
 
+
+
+
+
+
 @media (width <= 700px) {
   .image_logo {
     block-size: 90%;
