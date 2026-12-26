@@ -8,6 +8,8 @@
 
   --block-background-color: rgba(255, 255, 255, 0.82);
 
+  --surface: #fff;
+
   --main-text-color: #111b43;
   --text-color: #59627f;
 
@@ -29,6 +31,8 @@
   --nav-background-color: rgba(18, 27, 59);
 
   --block-background-color: rgba(18, 27, 59, 0.88);
+
+  --surface: #1d203d;
 
   --main-text-color: #f1f3ff;
   --text-color: #b4bddb;

@@ -79,6 +79,10 @@ buttonModalClose.addEventListener("click", () => {
   document.documentElement.style.overflow = "";
 })
 
+modal.addEventListener("close", () => {
+  document.documentElement.style.overflow = "";
+});
+
 //modal.addEventListener("click", (e) => { закрытие при нажатии на фон
 //  if (e.target === modal) {
 //    modal.close()

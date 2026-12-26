@@ -33,11 +33,11 @@
 		<link rel="apple-touch-icon" href="./images/icoCircle.png" />
 		<!-- иконка как у приложения -->
 
-		<link rel="stylesheet" href="./CSS-files/global.css" />
-		<link rel="stylesheet" href="./CSS-files/header.css" />
-		<link rel="stylesheet" href="./CSS-files/main.css" />
-		<link rel="stylesheet" href="./CSS-files/modal.css">
-		<link rel="stylesheet" href="./CSS-files/roots.css" />
+		<link rel="stylesheet" href="./CSS-files/global.css"/>
+		<link rel="stylesheet" href="./CSS-files/header.css"/>
+		<link rel="stylesheet" href="./CSS-files/main.css"/>
+		<link rel="stylesheet" href="./CSS-files/modal.css"/>
+		<link rel="stylesheet" href="./CSS-files/roots.css"/>
 	</head>
 
 	<body>
@@ -114,7 +114,7 @@
 						</svg>
 					</button>
 					<button class="button button-about" type="button">
-						<ico>ⓘ</ico> О проекте
+						<span>ⓘ</span> О проекте
 					</button>
 					<button class="button nav-button" type="button">
 						<svg class="icon">
@@ -325,7 +325,7 @@
 						</p>
 					</article>
 					<article class="block how-better">
-						<div class="block test example">🖥️ 👀</div>
+						<div class="block example">🖥️ 👀</div>
 						<h3>Проверьте экран</h3>
 						<p class="note">
 							Посмотрите на материал с последнего ряда и при освещении, в
@@ -334,7 +334,36 @@
 					</article>
 				</div>
 			</section>
+
+			<!-- Подбор противоположного тона и реальная проверка контраста -->
+			<section class="wrap lab block" id="wheel" aria-labelledby="lab-title">
+				<div class="lab-intro">
+					<span class="eyebrow"><svg class="icon"><use href="#palette"/></svg>Интерактив</span>
+					<h2 class="title-card-block">Цветовой круг</h2>
+					<p>Выберите цвет на круге или перетащите маркер. Второй маркер покажет противоположный оттенок.</p>
+				</div>
+				<div class="picker">
+					<div id="disc" role="slider" aria-label="Цветовой тон" aria-valuemin="0" aria-valuemax="359" aria-valuenow="230" aria-describedby="keys" tabindex="0">
+						<canvas width="840" height="840" aria-hidden="true"></canvas>
+						<div class="axis"></div><i id="point-a"></i><i id="point-b"></i>
+					</div>
+					<label class="lightness">Яркость <input id="brightness" type="range" min="0" max="100" value="96"><output for="brightness" id="value">96%</output></label>
+				</div>
+				<div class="results">
+					<div class="pair">
+						<button class="sample button block" id="base" data-copy=""><i></i><span>Основной<strong></strong><small class="note"></small></span><svg class="icon"><use href="#copy"/></svg></button>
+						<button class="sample button block" id="opposite" data-copy=""><i></i><span>Комплементарный<strong></strong><small class="note"></small></span><svg class="icon"><use href="#copy"/></svg></button>
+					</div>
+					<div class="test">
+						<div id="example" aria-hidden="true">Текст на слайде</div>
+						<div aria-live="polite" aria-atomic="true"><strong id="ratio"></strong><p id="verdict"></p></div>
+					</div>
+					<button class="inline button" id="fix" aria-pressed="false">Подобрать читаемый текст</button>
+				</div>
+			</section>
 		</main>
+
+		<!-- подвал -->
 		<footer></footer>
 
 		<!-- диалоги(модальные окна) -->
@@ -407,6 +436,7 @@
 		</dialog>
 
 		<!-- скрипты -->
+		<script src="./JS-files/color-wheel.js"></script>
 		<script src="./JS-files/main.js"></script>
 	</body>
 </html>
